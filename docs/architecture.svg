@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 850" width="460" height="850" font-family="IBM Plex Sans, Segoe UI, Helvetica Neue, Arial, sans-serif" role="img" aria-label="Iomega park architecture">
+<title>Iomega park architecture</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4fd1"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5d6b82"/></marker></defs>
+<rect width="460" height="850" rx="16" fill="#ffffff"/>
+<g><rect x="30" y="18" width="380" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="44" y="47" fill="#14213d" font-size="19" font-weight="600">Administrator</text><text x="44" y="71" fill="#5d6b82" font-size="15.5">chats with the park manager</text></g>
+<rect x="16" y="128" width="408" height="140" rx="14" fill="#e6ebf2" stroke="#c9d1dd" stroke-dasharray="4 4"/>
+<text x="352" y="258" text-anchor="end" fill="#5d6b82" font-size="14" font-weight="600" letter-spacing=".7">COORDINATION</text>
+<g><rect x="30" y="152" width="185" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="44" y="181" fill="#14213d" font-size="17.5" font-weight="600">Park manager</text><text x="44" y="205" fill="#5d6b82" font-size="13.5">always-on agent session</text></g>
+<g><rect x="225" y="152" width="185" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="239" y="181" fill="#14213d" font-size="17.5" font-weight="600">Control server</text><text x="239" y="205" fill="#5d6b82" font-size="13.5">dashboard · nightly checks</text></g>
+<rect x="16" y="316" width="408" height="140" rx="14" fill="#e6ebf2" stroke="#c9d1dd" stroke-dasharray="4 4"/>
+<text x="410" y="446" text-anchor="end" fill="#5d6b82" font-size="14" font-weight="600" letter-spacing=".7">SCHOOL PCS</text>
+<g><rect x="30" y="340" width="380" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="44" y="369" fill="#14213d" font-size="19" font-weight="600">5 recycled posts</text><text x="44" y="393" fill="#5d6b82" font-size="15.5">Unity · Blender · coding agents</text></g>
+<rect x="16" y="504" width="408" height="156" rx="14" fill="#e6ebf2" stroke="#c9d1dd" stroke-dasharray="4 4"/>
+<text x="410" y="650" text-anchor="end" fill="#5d6b82" font-size="14" font-weight="600" letter-spacing=".7">GIT</text>
+<g><rect x="30" y="528" width="160" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="44" y="557" fill="#14213d" font-size="17.5" font-weight="600">develop</text><text x="44" y="581" fill="#5d6b82" font-size="13.5">test · CI on the posts</text></g>
+<g><rect x="250" y="528" width="160" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="264" y="557" fill="#14213d" font-size="17.5" font-weight="600">master</text><text x="264" y="581" fill="#5d6b82" font-size="13.5">production</text></g>
+<rect x="16" y="708" width="408" height="126" rx="14" fill="#e6ebf2" stroke="#c9d1dd" stroke-dasharray="4 4"/>
+<text x="410" y="824" text-anchor="end" fill="#5d6b82" font-size="14" font-weight="600" letter-spacing=".7">VR ROOM</text>
+<g><rect x="30" y="732" width="380" height="68" rx="10" fill="#fff" stroke="#1f4fd1" stroke-width="2.4"/><text x="44" y="761" fill="#14213d" font-size="19" font-weight="600">8 Meta Quest headsets</text><text x="44" y="785" fill="#5d6b82" font-size="15.5">HMS channels: test and prod</text></g>
+<path d="M110 86L110 152" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="84" cy="107" r="11" fill="#f2b705"/><text x="84" y="111.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">1</text>
+<text x="126" y="112" text-anchor="start" fill="#1f4fd1" font-size="15" font-weight="600">asks for work</text>
+<path d="M110 220L110 340" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="84" cy="292" r="11" fill="#f2b705"/><text x="84" y="296.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">2</text>
+<text x="126" y="297" text-anchor="start" fill="#1f4fd1" font-size="15" font-weight="600">lends a post, starts agents</text>
+<path d="M370 220L370 340" fill="none" stroke="#5d6b82" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M110 408L110 528" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="84" cy="480" r="11" fill="#f2b705"/><text x="84" y="484.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">3</text>
+<text x="126" y="485" text-anchor="start" fill="#1f4fd1" font-size="15" font-weight="600">commit, merge request</text>
+<path d="M190 562L250 562" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="220" cy="544" r="11" fill="#f2b705"/><text x="220" y="548.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">6</text>
+<text x="220" y="622" text-anchor="middle" fill="#1f4fd1" font-size="14" font-weight="600">after a shared trial</text>
+<path d="M110 596L110 732" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="84" cy="684" r="11" fill="#f2b705"/><text x="84" y="688.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">4</text>
+<text x="126" y="689" text-anchor="start" fill="#1f4fd1" font-size="15" font-weight="600">test build</text>
+<path d="M330 596L330 732" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="304" cy="684" r="11" fill="#f2b705"/><text x="304" y="688.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">7</text>
+<text x="346" y="689" text-anchor="start" fill="#1f4fd1" font-size="15" font-weight="600">release</text>
+<path d="M410 766L436 766L436 374L410 374" fill="none" stroke="#1f4fd1" stroke-width="2.6"  marker-end="url(#a)" />
+<circle cx="436" cy="440" r="11" fill="#f2b705"/><text x="436" y="444.5" text-anchor="middle" fill="#14213d" font-size="13" font-weight="700" font-family="IBM Plex Mono, Consolas, monospace">5</text>
+<text x="452" y="585" text-anchor="middle" fill="#1f4fd1" font-size="15" font-weight="600" transform="rotate(-90 452 585)">video + logs</text>
+</svg>
